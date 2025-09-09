@@ -1,47 +1,3 @@
-// import 'package:flutter/material.dart';
-// import 'package:maringa_turista/widgets/noticia_card.dart';
-
-// class NoticiaPage extends StatelessWidget {
-//   const NoticiaPage({super.key});
-
-//   @override
-//   Widget build(BuildContext context) {
-//     return SizedBox(
-//       height: 250,
-//       child: ListView(
-//         scrollDirection: Axis.horizontal,
-//         padding: const EdgeInsets.symmetric(horizontal: 16),
-//         children: const [
-//           NoticiaCard(
-//             imageUrl:
-//                 'https://images.unsplash.com/photo-1510525000000-000000000000?fit=crop&w=500', // Use sua imagem
-//             category: 'SCIENCE',
-//             title: 'Four ways to stop deforestation in the Amazon',
-//           ),
-//           NoticiaCard(
-//             imageUrl:
-//                 'https://images.unsplash.com/photo-1510525000000-000000000000?fit=crop&w=500', // Use sua imagem
-//             category: 'CULTURE',
-//             title: 'The crossroads of the largest library in the world',
-//           ),
-//           NoticiaCard(
-//             imageUrl:
-//                 'https://images.unsplash.com/photo-1510525000000-000000000000?fit=crop&w=500', // Use sua imagem
-//             category: 'SOCIETY',
-//             title: 'Another news title here',
-//           ),
-//           NoticiaCard(
-//             imageUrl:
-//                 'https://images.unsplash.com/photo-1510525000000-000000000000?fit=crop&w=500', // Use sua imagem
-//             category: 'SOCIETY',
-//             title: 'Another news title here',
-//           ),
-//         ],
-//       ),
-//     );
-//   }
-// }
-
 import 'package:flutter/material.dart';
 import 'package:maringa_turista/core/constants/app_colors.dart';
 import 'package:maringa_turista/widgets/noticia_card.dart';
@@ -153,8 +109,8 @@ class _NoticiaPageState extends State<NoticiaPage> {
                   final noticia = _noticias[index];
                   return NoticiaCard(
                     imageUrl: noticia['imageUrl']!,
-                    category: noticia['category']!,
-                    title: noticia['title']!,
+                    categoria: noticia['category']!,
+                    titulo: noticia['title']!,
                   );
                 },
               ),

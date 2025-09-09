@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:maringa_turista/core/constants/app_colors.dart';
 import 'package:maringa_turista/features/eventos/eventos_list_page.dart';
+import 'package:maringa_turista/features/noticia/noticia_page.dart';
 import 'package:maringa_turista/features/ponto_turistico/pontos_turisticos_list_page.dart';
 
 class CustomScaffold extends StatefulWidget {
@@ -17,10 +18,7 @@ class _CustomScaffoldState extends State<CustomScaffold> {
   final List<Widget> _widgetOptions = <Widget>[
     const PontosTuristicosListPage(),
     const EventosListPage(),
-    const Text(
-      'Tela de Perfil',
-      style: TextStyle(fontSize: 30, fontWeight: FontWeight.bold),
-    ),
+    const NoticiaPage(),
   ];
 
   void _onItemTapped(int index) {

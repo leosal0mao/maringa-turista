@@ -1,16 +1,20 @@
 import 'package:flutter/material.dart';
+import 'package:maringa_turista/core/constants/app_colors.dart';
 import 'package:maringa_turista/features/ponto_turistico/detalhes_ponto_turistico_page.dart';
+import 'package:maringa_turista/widgets/botao_favorito.dart';
 
 class PontoTuristicoCard extends StatelessWidget {
   final String foto;
   final String localizacao;
   final String preco;
+  final String endereco;
 
   const PontoTuristicoCard({
     super.key,
     required this.foto,
     required this.localizacao,
     required this.preco,
+    required this.endereco,
   });
 
   @override
@@ -69,17 +73,26 @@ class PontoTuristicoCard extends StatelessWidget {
                       localizacao,
                       style: const TextStyle(
                         color: Colors.white,
-                        fontSize: 24,
-                        fontWeight: FontWeight.bold,
+                        fontSize: 20,
+                        fontWeight: FontWeight.w800,
                       ),
                     ),
                     const SizedBox(height: 4),
                     Row(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
-                        const Text(
-                          'Hokkaido 040-0000, JAP',
-                          style: TextStyle(color: Colors.white70, fontSize: 14),
+                        Expanded(
+                          // Envolva o Text com Expanded
+                          child: Text(
+                            endereco,
+                            maxLines: 2,
+                            overflow: TextOverflow.ellipsis,
+                            style: TextStyle(
+                              color: Colors.white70,
+                              fontWeight: FontWeight.w400,
+                              fontSize: 14,
+                            ),
+                          ),
                         ),
                         Container(
                           padding: const EdgeInsets.symmetric(
@@ -93,7 +106,7 @@ class PontoTuristicoCard extends StatelessWidget {
                           child: Text(
                             preco,
                             style: TextStyle(
-                              color: Colors.grey[800],
+                              color: AppColors.secundaria,
                               fontWeight: FontWeight.bold,
                             ),
                           ),
@@ -111,27 +124,7 @@ class PontoTuristicoCard extends StatelessWidget {
                 right: 15,
                 child: Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    Container(
-                      padding: const EdgeInsets.all(5),
-                      decoration: BoxDecoration(
-                        color: Colors.white54,
-                        borderRadius: BorderRadius.circular(25),
-                      ),
-                    ),
-                    Container(
-                      padding: const EdgeInsets.all(8),
-                      decoration: BoxDecoration(
-                        color: Colors.white54,
-                        shape: BoxShape.circle,
-                      ),
-                      child: const Icon(
-                        Icons.favorite_border,
-                        color: Colors.white,
-                        size: 20,
-                      ),
-                    ),
-                  ],
+                  children: [BotaoFavorito()],
                 ),
               ),
             ],

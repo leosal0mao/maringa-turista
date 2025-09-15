@@ -13,27 +13,35 @@ class _NoticiaPageState extends State<NoticiaPage> {
   final List<Map<String, String>> _noticias = [
     {
       'imageUrl':
-          'https://blog.emania.com.br/wp-content/uploads/2015/09/papers.co-ma57-rainy-city-nature-22-wallpaper.jpg', // Substitua pelos seus links
-      'category': 'SCIENCE',
-      'title': 'Four ways to stop deforestation in the Amazon',
+          'https://noticias.maringa.com/storage/noticias/R7aqn-o-agente-secreto-sera-representante-do-brasil-na-disputa-por-uma-indicacao-no-oscar-2026.webp',
+      'category': 'CINEMA',
+      'title':
+          '‘O Agente Secreto’ será o representante do Brasil na disputa por uma indicação ao Oscar 2026',
+      //https://noticias.maringa.com/30453/o-agente-secreto-sera-o-representante-do-brasil-na-disputa-por-uma-indicacao-ao-oscar-2026
     },
     {
       'imageUrl':
-          'https://dus6dayednven.cloudfront.net/app/uploads/2022/05/1-DSC00855-Editar_baja.jpg',
-      'category': 'CULTURE',
-      'title': 'The crossroads of the largest library in the world',
+          'https://noticias.maringa.com/storage/noticias/a79JQ-prefeitura-de-maringa-abre-inscricoes-para-5-show-de-talentos-de-aposentados-e-pensionistas.webp',
+      'category': 'CULTURA',
+      'title':
+          'Prefeitura de Maringá abre inscrições para 5ª Show de Talentos de aposentados e pensionistas',
+      //https://noticias.maringa.com/30440/prefeitura-de-maringa-abre-inscricoes-para-5-show-de-talentos-de-aposentados-e-pensionistas
     },
     {
       'imageUrl':
-          'https://blog.emania.com.br/wp-content/uploads/2015/09/papers.co-ma57-rainy-city-nature-22-wallpaper.jpg',
-      'category': 'SOCIETY',
-      'title': 'Another news title here',
+          'https://noticias.maringa.com/storage/noticias/viRG7-a-sogra-perfeita-2-demon-slayer-e-sonhar-com-leoes-estreiam-nesta-quinta-11-em-maringa.webp',
+      'category': 'CINEMA',
+      'title':
+          'A Sogra Perfeita 2, Demon Slayer e Sonhar com Leões estreiam nesta quinta (11), em Maringá',
+      //https://noticias.maringa.com/30426/a-sogra-perfeita-2-demon-slayer-e-sonhar-com-leoes-estreiam-nesta-quinta-11-em-maringa
     },
     {
       'imageUrl':
-          'https://dus6dayednven.cloudfront.net/app/uploads/2022/05/1-DSC00855-Editar_baja.jpg',
-      'category': 'SOCIETY',
-      'title': 'Another news title here',
+          'https://noticias.maringa.com/storage/noticias/oVLtN-ruma-lab-abre-inscricoes-para-11-oficinas-gratuitas-de-artes-visuais-veja-opcoes.webp',
+      'category': 'ARTES',
+      'title':
+          'Ruma Lab abre inscrições para 11 oficinas gratuitas de artes visuais; veja opções',
+      //https://noticias.maringa.com/30416/ruma-lab-abre-inscricoes-para-11-oficinas-gratuitas-de-artes-visuais-veja-opcoes
     },
   ];
 

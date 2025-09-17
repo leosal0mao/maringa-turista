@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:maringa_turista/core/constants/app_colors.dart';
 import 'package:maringa_turista/features/eventos/detalhes_evento_page.dart';
-import 'package:maringa_turista/widgets/botao_favorito.dart';
 
 class EventoCard extends StatelessWidget {
   final String foto;
@@ -34,6 +33,7 @@ class EventoCard extends StatelessWidget {
                 nomeEvento: nomeEvento,
                 endereco: endereco,
                 descricao: descricao,
+                preco: '0',
               ),
             ),
           );

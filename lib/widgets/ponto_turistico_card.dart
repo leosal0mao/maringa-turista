@@ -8,6 +8,7 @@ class PontoTuristicoCard extends StatelessWidget {
   final String localizacao;
   final String preco;
   final String endereco;
+  final String descricao;
 
   const PontoTuristicoCard({
     super.key,
@@ -15,6 +16,7 @@ class PontoTuristicoCard extends StatelessWidget {
     required this.localizacao,
     required this.preco,
     required this.endereco,
+    required this.descricao,
   });
 
   @override
@@ -31,6 +33,8 @@ class PontoTuristicoCard extends StatelessWidget {
                 foto: foto,
                 localizacao: localizacao,
                 preco: preco,
+                endereco: endereco,
+                descricao: descricao,
               ),
             ),
           );

@@ -1,5 +1,6 @@
 // noticia_detail_page.dart
 import 'package:flutter/material.dart';
+import 'package:maringa_turista/core/constants/app_colors.dart';
 
 class DetalhesNoticiaPage extends StatelessWidget {
   final String imageUrl;
@@ -21,9 +22,8 @@ class DetalhesNoticiaPage extends StatelessWidget {
       body: SingleChildScrollView(
         child: Column(
           children: [
-            // Imagem de destaque com Hero
             Hero(
-              tag: imageUrl, // A mesma tag da tela anterior
+              tag: imageUrl,
               child: Image.network(
                 imageUrl,
                 height: 200,
@@ -39,14 +39,20 @@ class DetalhesNoticiaPage extends StatelessWidget {
                 children: [
                   const SizedBox(height: 16),
                   Text(
+                    textAlign: TextAlign.justify,
                     titulo,
                     style: const TextStyle(
+                      color: AppColors.secundaria,
                       fontSize: 24,
                       fontWeight: FontWeight.bold,
                     ),
                   ),
                   const SizedBox(height: 16),
-                  Text(textoNoticia, style: const TextStyle(fontSize: 16)),
+                  Text(
+                    textoNoticia,
+                    textAlign: TextAlign.justify,
+                    style: const TextStyle(fontSize: 16),
+                  ),
                 ],
               ),
             ),

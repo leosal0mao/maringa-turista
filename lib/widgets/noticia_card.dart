@@ -6,12 +6,14 @@ class NoticiaCard extends StatelessWidget {
   final String imageUrl;
   final String categoria;
   final String titulo;
+  final String texto;
 
   const NoticiaCard({
     super.key,
     required this.imageUrl,
     required this.categoria,
     required this.titulo,
+    required this.texto,
   });
 
   @override
@@ -23,7 +25,7 @@ class NoticiaCard extends StatelessWidget {
             builder: (context) => DetalhesNoticiaPage(
               imageUrl: imageUrl,
               titulo: titulo,
-              textoNoticia: 'Texto completo da notícia...', // Texto de exemplo
+              textoNoticia: texto, // Texto de exemplo
             ),
           ),
         );
